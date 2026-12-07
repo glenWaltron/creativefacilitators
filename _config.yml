@@ -1,0 +1,3 @@
+# Keep repo notes off the live site
+exclude:
+  - CLAUDE.md

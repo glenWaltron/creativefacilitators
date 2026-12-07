@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:creative-facilitator-summit-2027@creativefacilitators.com
-DTSTAMP:20260907T000000Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270218
+DTSTAMP:20261207T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270430
 SUMMARY:Creative Facilitator Summit
-LOCATION:ArtPlay\, Birrarung Marr\, Melbourne VIC (Day 1) and Arts Centre Me
- lbourne (Day 2)
-DESCRIPTION:A two-day national gathering for artists working as creative fac
- ilitators. Day one at ArtPlay\, day two at Arts Centre Melbourne. Presented
-  by Playable Streets with ArtPlay and Arts Centre Melbourne.\n\nDetails and
-  registration: https://creativefacilitators.com
+LOCATION:ArtPlay\, Birrarung Marr\, Melbourne VIC (day one) and Arts Centre Me
+ lbourne (day two)
+DESCRIPTION:Creative people using their creativity to encourage creativity 
+ in others. Free to attend. Both days 10am to 4pm. Day one at ArtPlay\, day
+  two at Arts Centre Melbourne. Presented by Playable Streets with ArtPlay\
+ , Arts Centre Melbourne and Deakin University.\n\nDetails and registration
+ : https://creativefacilitators.com
 URL:https://creativefacilitators.com
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
