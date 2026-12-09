@@ -126,8 +126,9 @@
   .people{margin:0;padding:0;list-style:none;
     display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem 2rem}
   .people img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;margin:0 0 0.8rem;background:var(--hairline)}
-  .people .ph{position:relative;height:0;padding-top:100%;margin:0 0 0.8rem;background:var(--flame);color:var(--paper)}
-  .people .ph span{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:2.4rem;letter-spacing:-0.02em}
+  .people .ph{position:relative;height:0;padding-top:100%;margin:0 0 0.8rem}
+  .people .ph .bars{position:absolute;top:0;left:0;right:0;bottom:0;display:flex;justify-content:space-between}
+  .people .ph .bars span{display:block;width:16%;background:var(--flame)}
   .people h3{font-size:1.05rem;font-weight:600;margin-bottom:0.15rem}
   .people p{margin:0;font-size:0.95rem;line-height:1.45}
 
@@ -364,7 +365,7 @@
         Sydney Opera House and co directs BIG Kids Magazine.</p>
       </li>
       <li>
-        <div class="ph" aria-hidden="true"><span>Panel</span></div>
+        <div class="ph" aria-hidden="true"><div class="bars"><span></span><span></span><span></span><span></span><span></span></div></div>
         <h3>Creative facilitator panel</h3>
         <p>A panel discussion with artists at different stages of their careers,
         from recent graduates to established practitioners, drawing on what we made
