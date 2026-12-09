@@ -132,12 +132,12 @@
   .signup .wrap{padding-top:clamp(2.6rem,6vw,3.6rem);padding-bottom:clamp(2.6rem,6vw,3.6rem)}
   .signup h2{color:var(--flame)}
   .signup p{color:var(--paper);opacity:0.9}
-  .form-row{display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:1.4rem;max-width:520px}
-  .signup input[type=email]{
+  .form-row{display:flex;flex-wrap:wrap;gap:0.6rem;margin-top:1.4rem;max-width:720px}
+  .signup input[type=email],.signup input[type=text]{
     flex:1 1 260px;padding:0.78rem 0.9rem;font:inherit;font-size:1rem;
     border:2px solid var(--paper);background:transparent;color:var(--paper);
   }
-  .signup input[type=email]::placeholder{color:rgba(255,248,248,0.6)}
+  .signup input::placeholder{color:rgba(255,248,248,0.6)}
   .signup button{
     padding:0.78rem 1.25rem;font-family:"Albert Sans",sans-serif;font-weight:600;
     font-size:1rem;border:2px solid var(--flame);background:var(--flame);color:var(--paper);cursor:pointer;
@@ -408,18 +408,19 @@
       Facilitators Network.
     </p>
 
-    <!-- Replace the action URL below with your own Mailchimp embedded form URL. -->
-    <form action="https://YOUR-ACCOUNT.us1.list-manage.com/subscribe/post?u=YOUR_U_VALUE&amp;id=YOUR_ID_VALUE"
-          method="post" target="_blank" novalidate>
-      <label class="hidden-field" for="mce-EMAIL">Email address</label>
+    <form action="https://playablestreets.us20.list-manage.com/subscribe/post?u=aa0855bc62a0c2ae02237a562&amp;id=23c1d317a9&amp;f_id=00183aeef0"
+          method="post" target="_blank">
       <div class="form-row">
+        <label class="hidden-field" for="mce-FNAME">First name</label>
+        <input type="text" name="FNAME" id="mce-FNAME" placeholder="First name" autocomplete="given-name">
+        <label class="hidden-field" for="mce-EMAIL">Email address</label>
         <input type="email" name="EMAIL" id="mce-EMAIL" required
                placeholder="you@example.com" autocomplete="email">
         <button type="submit" name="subscribe">Sign me up</button>
       </div>
-      <!-- Mailchimp bot trap. Replace with the matching field from your own embed code. -->
+      <input type="hidden" name="tags" value="4248514">
       <div class="hidden-field" aria-hidden="true">
-        <input type="text" name="b_YOUR_U_VALUE_YOUR_ID_VALUE" tabindex="-1" value="">
+        <input type="text" name="b_aa0855bc62a0c2ae02237a562_23c1d317a9" tabindex="-1" value="">
       </div>
     </form>
   </div>
