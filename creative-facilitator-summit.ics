@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:creative-facilitator-summit-2027@creativefacilitators.com
-DTSTAMP:20261207T000000Z
-SEQUENCE:1
+DTSTAMP:20261209T000000Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270430
-SUMMARY:Creative Facilitator Summit
+SUMMARY:2027 Creative Facilitators Summit
 LOCATION:ArtPlay\, Birrarung Marr\, Melbourne VIC (day one) and Arts Centre Me
  lbourne (day two)
 DESCRIPTION:Creative people using their creativity to encourage creativity 
@@ -23,7 +23,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 TRIGGER:-P7D
 ACTION:DISPLAY
-DESCRIPTION:Creative Facilitator Summit next week
+DESCRIPTION:Creative Facilitators Summit next week
 END:VALARM
 END:VEVENT
 END:VCALENDAR

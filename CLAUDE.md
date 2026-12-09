@@ -1,6 +1,6 @@
 # creativefacilitators.com
 
-Public site for the Creative Facilitator Summit, run by Dr Glen Walton (Playable Streets). Wed 28 and Thu 29 April 2027. Day one at ArtPlay, Birrarung Marr. Day two at Arts Centre Melbourne. Free to attend. Both days 10am to 4pm.
+Public site for the 2027 Creative Facilitators Summit, run by Dr Glen Walton (Playable Streets). Wed 28 and Thu 29 April 2027. Day one at ArtPlay, Birrarung Marr. Day two at Arts Centre Melbourne. Free to attend. Both days 10am to 4pm.
 
 ## How the site works
 * One static page: index.html (inline CSS, no build step). Calendar file: creative-facilitator-summit.ics. Partner logos in logos/
